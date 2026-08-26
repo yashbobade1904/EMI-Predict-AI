@@ -1,0 +1,26 @@
+{
+  "best_classifier": "XGBoostClassifier",
+  "classifier_metrics": {
+    "LogisticRegression": {
+      "accuracy": 0.9131546442687747,
+      "precision": 0.8917586367839073,
+      "recall": 0.9131546442687747,
+      "f1_score": 0.8940738349252131,
+      "roc_auc": 0.9736985313967789
+    },
+    "RandomForestClassifier": {
+      "accuracy": 0.9548542490118577,
+      "precision": 0.9472418654770807,
+      "recall": 0.9548542490118577,
+      "f1_score": 0.9435016919307627,
+      "roc_auc": 0.9963365949346876
+    },
+    "XGBoostClassifier": {
+      "accuracy": 0.9776309288537549,
+      "precision": 0.9763401955559332,
+      "recall": 0.9776309288537549,
+      "f1_score": 0.9763785355700176,
+      "roc_auc": 0.9985173288557871
+    }
+  }
+}

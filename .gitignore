@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.streamlit/
+mlartifacts/
+*.pkl.tmp
+.DS_Store

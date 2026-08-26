@@ -1,0 +1,23 @@
+{
+  "best_regressor": "XGBoostRegressor",
+  "regressor_metrics": {
+    "LinearRegression": {
+      "rmse": 4049.521855794949,
+      "mae": 2896.6950002742856,
+      "r2_score": 0.7285365192241076,
+      "mape": 182.4649806628305
+    },
+    "RandomForestRegressor": {
+      "rmse": 1199.65880146815,
+      "mae": 476.0376107016197,
+      "r2_score": 0.976175740648665,
+      "mape": 11.654346529418797
+    },
+    "XGBoostRegressor": {
+      "rmse": 713.899930350074,
+      "mae": 231.2465968091385,
+      "r2_score": 0.9915631836018405,
+      "mape": 8.879288224019366
+    }
+  }
+}
